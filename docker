@@ -1,0 +1,5 @@
+docker pull anilkumarbh/abh-json:1.0
+docker images
+docker rm -f devops-api
+docker run -d --name devops-api -p 4000:3000 anilkumarbh/abh-json:1.0
+docker ps
